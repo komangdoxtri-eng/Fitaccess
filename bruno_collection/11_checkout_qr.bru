@@ -1,0 +1,17 @@
+meta {
+  name: 11_checkout_qr
+  type: http
+  seq: 11
+}
+
+post {
+  url: http://127.0.0.1:8000/api/v1/presensi/checkout
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "kode_qr": "TEMPEL_KODE_QR_DARI_TRANSAKSI"
+  }
+}

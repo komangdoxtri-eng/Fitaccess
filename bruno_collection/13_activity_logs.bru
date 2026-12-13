@@ -1,0 +1,11 @@
+meta {
+  name: 13_activity_logs
+  type: http
+  seq: 13
+}
+
+get {
+  url: http://127.0.0.1:8000/api/v1/logs?limit=20
+  body: none
+  auth: none
+}

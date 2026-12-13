@@ -1,0 +1,20 @@
+meta {
+  name: 06_create_transaksi
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://127.0.0.1:8000/api/v1/transaksi
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "id_anggota": 1,
+    "id_paket": 2,
+    "id_pengguna": 2,
+    "metode_pembayaran": "QRIS"
+  }
+}

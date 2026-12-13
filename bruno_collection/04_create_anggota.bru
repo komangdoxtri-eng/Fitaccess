@@ -1,0 +1,19 @@
+meta {
+  name: 04_create_anggota
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://127.0.0.1:8000/api/v1/anggota
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nama_lengkap": "Andi Wijaya",
+    "nomor_telepon": "081355551234",
+    "email": "andi@fitaccess.id"
+  }
+}
